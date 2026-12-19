@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" fill="none">
+    <rect width="600" height="600" fill="#0D0F14" rx="16"/>
+    
+    <!-- Technical Grid -->
+    <defs>
+        <pattern id="grid-10" width="24" height="24" patternUnits="userSpaceOnUse">
+            <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#171B24" stroke-width="1"/>
+        </pattern>
+        <linearGradient id="card-border-10" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.6"/>
+            <stop offset="50%" stop-color="#2A303C" stop-opacity="0.8"/>
+            <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.3"/>
+        </linearGradient>
+    </defs>
+    <rect width="600" height="600" fill="url(#grid-10)" rx="16"/>
+    <rect x="1.5" y="1.5" width="597" height="597" rx="15" fill="none" stroke="url(#card-border-10)" stroke-width="2.5"/>
+    
+    <!-- Header: Bold &amp; High Contrast -->
+    <g transform="translate(40, 36)">
+        <!-- Top Pill Badge -->
+        <rect x="0" y="0" width="170" height="24" rx="4" fill="#0EA5E9" fill-opacity="0.2" stroke="#0EA5E9" stroke-width="1.5"/>
+        <circle cx="14" cy="12" r="4" fill="#0EA5E9"/>
+        <text x="26" y="16" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="0.05em">HARDWARE FORENSICS</text>
+        
+        <text x="420" y="16" fill="#7B818B" font-family="monospace" font-size="12" font-weight="bold">TYPE 10/12</text>
+        
+        <!-- Big Bold Title -->
+        <text x="0" y="62" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="700" letter-spacing="-0.02em">Camera Sensor Mismatch</text>
+        <line x1="0" y1="80" x2="520" y2="80" stroke="#2A303C" stroke-width="1.5"/>
+    </g>
+
+    
+            <!-- Sensor noise correlation curve -->
+            <g transform="translate(50, 140)">
+                <rect width="500" height="280" rx="10" fill="#141720" stroke="#2A303C" stroke-width="2"/>
+                
+                <g transform="translate(30, 25)">
+                    <rect width="440" height="140" rx="6" fill="#11202C" stroke="#1E3A5F"/>
+                    <text x="20" y="30" fill="#7DD3FC" font-family="sans-serif" font-size="13" font-weight="bold">PRNU SILICON SENSOR NOISE CORRELATION</text>
+                    
+                    <!-- Correlation wave -->
+                    <path d="M 30 100 Q 100 95, 140 98 T 200 45 T 260 98 T 400 100" fill="none" stroke="#0EA5E9" stroke-width="3"/>
+                    <circle cx="200" cy="45" r="6" fill="#EF4444"/>
+                    <text x="215" y="50" fill="#EF4444" font-family="sans-serif" font-size="13" font-weight="bold">CORRELATION = 0.08 (FAILED)</text>
+                    
+                    <line x1="30" y1="100" x2="410" y2="100" stroke="#475569" stroke-dasharray="2,2"/>
+                    <text x="20" y="125" fill="#94A3B8" font-family="sans-serif" font-size="11">Claimed: Sony IMX803 Sensor (iPhone 15 Pro)</text>
+                </g>
+                
+                <rect x="30" y="185" width="440" height="75" rx="6" fill="#1A2536" stroke="#0EA5E9" stroke-width="1.5"/>
+                <text x="50" y="215" fill="#38BDF8" font-family="sans-serif" font-size="14" font-weight="bold">HARDWARE FINGERPRINT CONFLICT</text>
+                <text x="50" y="240" fill="#BAE6FD" font-family="sans-serif" font-size="12">Photo lacks unique silicon sensor fingerprint of claimed camera</text>
+            </g>
+        
+
+    <!-- Footer Description -->
+    <g transform="translate(40, 525)">
+        <line x1="0" y1="0" x2="520" y2="0" stroke="#2A303C" stroke-width="1.5"/>
+        <text x="0" y="32" fill="#CBD5E1" font-family="sans-serif" font-size="14" font-weight="500">Detects spoofed camera models and fake device claims</text>
+        <text x="0" y="52" fill="#64748B" font-family="monospace" font-size="11">FORGIFY DETECTOR BUS · ACTIVE ANALYSIS</text>
+    </g>
+</svg>

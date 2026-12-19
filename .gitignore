@@ -1,0 +1,30 @@
+# Dependencies & builds
+node_modules/
+.next/
+out/
+dist/
+tsconfig.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python environments & caches
+python/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS, logs & local artifacts
+.DS_Store
+*.log
+Forgify-project.zip
+
+# Large PyTorch model weights
+*.pt
+*.pth
+

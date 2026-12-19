@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Source Code Pro";
+  src: url("/fonts/Source_Code_Pro/SourceCodePro-VariableFont_wght.ttf") format("truetype-variations");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Source Code Pro";
+  src: url("/fonts/Source_Code_Pro/SourceCodePro-Italic-VariableFont_wght.ttf") format("truetype-variations");
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@theme {
+  --color-bg-base: #0A0B0D;
+  --color-bg-surface: #101216;
+  --color-bg-elevated: #16181D;
+  --color-border-subtle: #1E2127;
+  --color-border-strong: #2A2E37;
+  --color-text-primary: #E6E8EB;
+  --color-text-secondary: #9BA1AC;
+  --color-text-tertiary: #7B818B;
+  --color-text-disabled: #454B54;
+
+  --color-kw: #C792EA;
+  --color-str: #C3E88D;
+  --color-fn: #82AAFF;
+  --color-num: #F78C6C;
+  --color-const: #FFCB6B;
+  --color-err: #F07178;
+  --color-cmt: #7C8494;
+
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-source-code-pro), "Source Code Pro", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+/* Force Source Code Pro everywhere monospace is requested */
+.font-mono,
+[class*="font-mono"],
+code,
+kbd,
+samp,
+pre {
+  font-family: var(--font-source-code-pro), "Source Code Pro", ui-monospace, "SF Mono", Menlo, Consolas, monospace !important;
+}
+
+html {
+  background-color: #0A0B0D;
+  color: #E6E8EB;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: #0A0B0D;
+  color: #E6E8EB;
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #2A2E37;
+  color: #E6E8EB;
+}
+
+:focus-visible {
+  outline: 2px solid #82AAFF;
+  outline-offset: 2px;
+}
+
+/* Hairline technical grid background */
+.terminal-grid {
+  background-image: radial-gradient(circle at 1px 1px, #1E2127 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.hairline-rules {
+  background-image: linear-gradient(to right, #1E2127 1px, transparent 1px),
+                    linear-gradient(to bottom, #1E2127 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Character cell figures */
+.ch-bar {
+  display: inline-block;
+  vertical-align: middle;
+  height: 1px;
+  background-color: #7B818B;
+}
+
+.ch-bar-accent {
+  background-color: #82AAFF;
+}
+
+.ch-bar-warning {
+  background-color: #F78C6C;
+}
+
+.ch-bar-success {
+  background-color: #C3E88D;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+/* High-visibility animated gradient header (White -> Medium Grey -> White) */
+@keyframes text-gradient-shift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.header-gradient-text {
+  background-image: linear-gradient(90deg, #FFFFFF 0%, #3D4554 50%, #FFFFFF 100%);
+  background-size: 200% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent !important;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  animation: text-gradient-shift 6s ease-in-out infinite;
+  display: inline-block;
+}
+
+.header-gradient-text * {
+  color: inherit !important;
+}
+
+.animate-text-gradient {
+  background-size: 200% auto;
+  animation: text-gradient-shift 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

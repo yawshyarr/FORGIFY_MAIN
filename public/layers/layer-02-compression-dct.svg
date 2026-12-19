@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" fill="none">
+    <rect width="600" height="600" fill="#0D0F14" rx="16"/>
+    
+    <!-- Technical Grid -->
+    <defs>
+        <pattern id="grid-02" width="24" height="24" patternUnits="userSpaceOnUse">
+            <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#171B24" stroke-width="1"/>
+        </pattern>
+        <linearGradient id="card-border-02" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.6"/>
+            <stop offset="50%" stop-color="#2A303C" stop-opacity="0.8"/>
+            <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.3"/>
+        </linearGradient>
+    </defs>
+    <rect width="600" height="600" fill="url(#grid-02)" rx="16"/>
+    <rect x="1.5" y="1.5" width="597" height="597" rx="15" fill="none" stroke="url(#card-border-02)" stroke-width="2.5"/>
+    
+    <!-- Header: Bold &amp; High Contrast -->
+    <g transform="translate(40, 36)">
+        <!-- Top Pill Badge -->
+        <rect x="0" y="0" width="170" height="24" rx="4" fill="#3B82F6" fill-opacity="0.2" stroke="#3B82F6" stroke-width="1.5"/>
+        <circle cx="14" cy="12" r="4" fill="#3B82F6"/>
+        <text x="26" y="16" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="0.05em">DOUBLE COMPRESSION</text>
+        
+        <text x="420" y="16" fill="#7B818B" font-family="monospace" font-size="12" font-weight="bold">TYPE 02/12</text>
+        
+        <!-- Big Bold Title -->
+        <text x="0" y="62" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="700" letter-spacing="-0.02em">Re-Saved &amp; Edited Images</text>
+        <line x1="0" y1="80" x2="520" y2="80" stroke="#2A303C" stroke-width="1.5"/>
+    </g>
+
+    
+            <!-- Double compression grid -->
+            <g transform="translate(50, 140)">
+                <rect width="500" height="280" rx="10" fill="#141720" stroke="#2A303C" stroke-width="2"/>
+                
+                <!-- Two comparison blocks -->
+                <g transform="translate(30, 30)">
+                    <rect width="200" height="120" rx="6" fill="#1A1F2B" stroke="#2A303C"/>
+                    <text x="15" y="25" fill="#9BA1AC" font-family="sans-serif" font-size="12" font-weight="bold">AUTHENTIC BACKGROUND</text>
+                    <text x="15" y="60" fill="#10B981" font-family="monospace" font-size="18" font-weight="bold">Q = 82 (Single-Save)</text>
+                    <text x="15" y="90" fill="#7B818B" font-family="sans-serif" font-size="11">Uniform 8×8 DCT grid</text>
+                </g>
+                
+                <g transform="translate(270, 30)">
+                    <rect width="200" height="120" rx="6" fill="#1F2433" stroke="#3B82F6" stroke-width="2"/>
+                    <text x="15" y="25" fill="#60A5FA" font-family="sans-serif" font-size="12" font-weight="bold">PASTED REGION</text>
+                    <text x="15" y="60" fill="#EF4444" font-family="monospace" font-size="18" font-weight="bold">Q = 96 (Re-Saved)</text>
+                    <text x="15" y="90" fill="#F87171" font-family="sans-serif" font-size="11">4px Grid-shift mismatch</text>
+                </g>
+                
+                <!-- Warning explanation banner -->
+                <rect x="30" y="180" width="440" height="75" rx="6" fill="#172033" stroke="#3B82F6" stroke-width="1.5"/>
+                <text x="50" y="210" fill="#60A5FA" font-family="sans-serif" font-size="14" font-weight="bold">DOUBLE-COMPRESSION DETECTED</text>
+                <text x="50" y="235" fill="#93C5FD" font-family="sans-serif" font-size="12">Document was modified and re-saved at a different quality factor</text>
+            </g>
+        
+
+    <!-- Footer Description -->
+    <g transform="translate(40, 525)">
+        <line x1="0" y1="0" x2="520" y2="0" stroke="#2A303C" stroke-width="1.5"/>
+        <text x="0" y="32" fill="#CBD5E1" font-family="sans-serif" font-size="14" font-weight="500">Exposes screenshots that were re-saved or selectively edited</text>
+        <text x="0" y="52" fill="#64748B" font-family="monospace" font-size="11">FORGIFY DETECTOR BUS · ACTIVE ANALYSIS</text>
+    </g>
+</svg>

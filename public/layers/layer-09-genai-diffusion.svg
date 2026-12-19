@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" fill="none">
+    <rect width="600" height="600" fill="#0D0F14" rx="16"/>
+    
+    <!-- Technical Grid -->
+    <defs>
+        <pattern id="grid-09" width="24" height="24" patternUnits="userSpaceOnUse">
+            <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#171B24" stroke-width="1"/>
+        </pattern>
+        <linearGradient id="card-border-09" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#A855F7" stop-opacity="0.6"/>
+            <stop offset="50%" stop-color="#2A303C" stop-opacity="0.8"/>
+            <stop offset="100%" stop-color="#A855F7" stop-opacity="0.3"/>
+        </linearGradient>
+    </defs>
+    <rect width="600" height="600" fill="url(#grid-09)" rx="16"/>
+    <rect x="1.5" y="1.5" width="597" height="597" rx="15" fill="none" stroke="url(#card-border-09)" stroke-width="2.5"/>
+    
+    <!-- Header: Bold &amp; High Contrast -->
+    <g transform="translate(40, 36)">
+        <!-- Top Pill Badge -->
+        <rect x="0" y="0" width="170" height="24" rx="4" fill="#A855F7" fill-opacity="0.2" stroke="#A855F7" stroke-width="1.5"/>
+        <circle cx="14" cy="12" r="4" fill="#A855F7"/>
+        <text x="26" y="16" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="0.05em">SYNTHETIC MEDIA</text>
+        
+        <text x="420" y="16" fill="#7B818B" font-family="monospace" font-size="12" font-weight="bold">TYPE 09/12</text>
+        
+        <!-- Big Bold Title -->
+        <text x="0" y="62" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="700" letter-spacing="-0.02em">AI-Generated Deepfake IDs</text>
+        <line x1="0" y1="80" x2="520" y2="80" stroke="#2A303C" stroke-width="1.5"/>
+    </g>
+
+    
+            <!-- AI Deepfake Frequency Spectrum -->
+            <g transform="translate(50, 140)">
+                <rect width="500" height="280" rx="10" fill="#141720" stroke="#2A303C" stroke-width="2"/>
+                
+                <!-- Mock Portrait Photo Frame -->
+                <g transform="translate(30, 25)">
+                    <rect width="150" height="180" rx="6" fill="#1A1D28" stroke="#A855F7" stroke-width="2"/>
+                    <circle cx="75" cy="70" r="32" fill="#334155"/>
+                    <path d="M35 150 C 35 115, 115 115, 115 150" fill="#334155"/>
+                    <rect x="15" y="145" width="120" height="24" rx="4" fill="#A855F7" fill-opacity="0.3" stroke="#A855F7"/>
+                    <text x="26" y="161" fill="#E9D5FF" font-family="sans-serif" font-size="10" font-weight="bold">AI SYNTHETIC FACE</text>
+                </g>
+                
+                <!-- Frequency domain spectral artifact -->
+                <g transform="translate(205, 25)">
+                    <rect width="265" height="180" rx="6" fill="#1D1528" stroke="#2A303C"/>
+                    <circle cx="132" cy="90" r="65" fill="none" stroke="#A855F7" stroke-width="1.5" stroke-dasharray="4,4"/>
+                    <circle cx="132" cy="90" r="35" fill="none" stroke="#EF4444" stroke-width="2"/>
+                    <!-- Periodic lattice spikes -->
+                    <circle cx="132" cy="55" r="4" fill="#EF4444"/>
+                    <circle cx="132" cy="125" r="4" fill="#EF4444"/>
+                    <circle cx="97" cy="90" r="4" fill="#EF4444"/>
+                    <circle cx="167" cy="90" r="4" fill="#EF4444"/>
+                    <text x="30" y="160" fill="#EF4444" font-family="sans-serif" font-size="11" font-weight="bold">LATTICE FREQUENCY PEAK DETECTED</text>
+                </g>
+                
+                <rect x="30" y="220" width="440" height="45" rx="6" fill="#221428" stroke="#A855F7" stroke-width="1.5"/>
+                <text x="50" y="248" fill="#D8B4FE" font-family="sans-serif" font-size="13" font-weight="bold">GENERATIVE AI FINGERPRINT: Midjourney / Stable Diffusion</text>
+            </g>
+        
+
+    <!-- Footer Description -->
+    <g transform="translate(40, 525)">
+        <line x1="0" y1="0" x2="520" y2="0" stroke="#2A303C" stroke-width="1.5"/>
+        <text x="0" y="32" fill="#CBD5E1" font-family="sans-serif" font-size="14" font-weight="500">Exposes AI-generated faces, fake synthetic IDs &amp; diffusion portraits</text>
+        <text x="0" y="52" fill="#64748B" font-family="monospace" font-size="11">FORGIFY DETECTOR BUS · ACTIVE ANALYSIS</text>
+    </g>
+</svg>

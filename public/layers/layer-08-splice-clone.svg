@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" fill="none">
+    <rect width="600" height="600" fill="#0D0F14" rx="16"/>
+    
+    <!-- Technical Grid -->
+    <defs>
+        <pattern id="grid-08" width="24" height="24" patternUnits="userSpaceOnUse">
+            <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#171B24" stroke-width="1"/>
+        </pattern>
+        <linearGradient id="card-border-08" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#6366F1" stop-opacity="0.6"/>
+            <stop offset="50%" stop-color="#2A303C" stop-opacity="0.8"/>
+            <stop offset="100%" stop-color="#6366F1" stop-opacity="0.3"/>
+        </linearGradient>
+    </defs>
+    <rect width="600" height="600" fill="url(#grid-08)" rx="16"/>
+    <rect x="1.5" y="1.5" width="597" height="597" rx="15" fill="none" stroke="url(#card-border-08)" stroke-width="2.5"/>
+    
+    <!-- Header: Bold &amp; High Contrast -->
+    <g transform="translate(40, 36)">
+        <!-- Top Pill Badge -->
+        <rect x="0" y="0" width="170" height="24" rx="4" fill="#6366F1" fill-opacity="0.2" stroke="#6366F1" stroke-width="1.5"/>
+        <circle cx="14" cy="12" r="4" fill="#6366F1"/>
+        <text x="26" y="16" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="0.05em">COPY-MOVE FRAUD</text>
+        
+        <text x="420" y="16" fill="#7B818B" font-family="monospace" font-size="12" font-weight="bold">TYPE 08/12</text>
+        
+        <!-- Big Bold Title -->
+        <text x="0" y="62" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="700" letter-spacing="-0.02em">Cloned Stamps &amp; Signatures</text>
+        <line x1="0" y1="80" x2="520" y2="80" stroke="#2A303C" stroke-width="1.5"/>
+    </g>
+
+    
+            <!-- Cloned Rubber Stamp -->
+            <g transform="translate(50, 140)">
+                <rect width="500" height="280" rx="10" fill="#141720" stroke="#2A303C" stroke-width="2"/>
+                
+                <!-- Original stamp -->
+                <g transform="translate(50, 25)">
+                    <circle cx="60" cy="60" r="50" fill="none" stroke="#6366F1" stroke-width="2.5" stroke-dasharray="6,3"/>
+                    <circle cx="60" cy="60" r="38" fill="none" stroke="#6366F1" stroke-width="1.5"/>
+                    <text x="28" y="58" fill="#6366F1" font-family="sans-serif" font-size="10" font-weight="bold">OFFICIAL</text>
+                    <text x="35" y="72" fill="#6366F1" font-family="sans-serif" font-size="10" font-weight="bold">STAMP</text>
+                    <text x="20" y="135" fill="#94A3B8" font-family="sans-serif" font-size="12" font-weight="bold">SOURCE SEAL</text>
+                </g>
+                
+                <!-- Arrow &amp; Match Lines -->
+                <path d="M 180 85 C 230 40, 270 40, 310 85" fill="none" stroke="#EF4444" stroke-width="2.5" stroke-dasharray="4,4"/>
+                <polygon points="315,85 305,75 307,87" fill="#EF4444"/>
+                
+                <!-- Cloned stamp -->
+                <g transform="translate(310, 25)">
+                    <circle cx="60" cy="60" r="50" fill="none" stroke="#EF4444" stroke-width="2.5" stroke-dasharray="6,3"/>
+                    <circle cx="60" cy="60" r="38" fill="none" stroke="#EF4444" stroke-width="1.5"/>
+                    <text x="28" y="58" fill="#EF4444" font-family="sans-serif" font-size="10" font-weight="bold">OFFICIAL</text>
+                    <text x="35" y="72" fill="#EF4444" font-family="sans-serif" font-size="10" font-weight="bold">STAMP</text>
+                    <text x="15" y="135" fill="#EF4444" font-family="sans-serif" font-size="12" font-weight="bold">CLONED COPY</text>
+                </g>
+                
+                <!-- Detection summary -->
+                <rect x="30" y="180" width="440" height="75" rx="6" fill="#1B1B30" stroke="#6366F1" stroke-width="1.5"/>
+                <text x="50" y="210" fill="#818CF8" font-family="sans-serif" font-size="14" font-weight="bold">214 IDENTICAL SIFT KEYPOINTS COPIED</text>
+                <text x="50" y="235" fill="#C7D2FE" font-family="sans-serif" font-size="12">Stamp was digitally copied from page 1 and pasted onto page 4</text>
+            </g>
+        
+
+    <!-- Footer Description -->
+    <g transform="translate(40, 525)">
+        <line x1="0" y1="0" x2="520" y2="0" stroke="#2A303C" stroke-width="1.5"/>
+        <text x="0" y="32" fill="#CBD5E1" font-family="sans-serif" font-size="14" font-weight="500">Catches copied authorized seals, duplicate stamps &amp; pasted signatures</text>
+        <text x="0" y="52" fill="#64748B" font-family="monospace" font-size="11">FORGIFY DETECTOR BUS · ACTIVE ANALYSIS</text>
+    </g>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" fill="none">
+    <rect width="600" height="600" fill="#0D0F14" rx="16"/>
+    
+    <!-- Technical Grid -->
+    <defs>
+        <pattern id="grid-04" width="24" height="24" patternUnits="userSpaceOnUse">
+            <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#171B24" stroke-width="1"/>
+        </pattern>
+        <linearGradient id="card-border-04" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.6"/>
+            <stop offset="50%" stop-color="#2A303C" stop-opacity="0.8"/>
+            <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.3"/>
+        </linearGradient>
+    </defs>
+    <rect width="600" height="600" fill="url(#grid-04)" rx="16"/>
+    <rect x="1.5" y="1.5" width="597" height="597" rx="15" fill="none" stroke="url(#card-border-04)" stroke-width="2.5"/>
+    
+    <!-- Header: Bold &amp; High Contrast -->
+    <g transform="translate(40, 36)">
+        <!-- Top Pill Badge -->
+        <rect x="0" y="0" width="170" height="24" rx="4" fill="#8B5CF6" fill-opacity="0.2" stroke="#8B5CF6" stroke-width="1.5"/>
+        <circle cx="14" cy="12" r="4" fill="#8B5CF6"/>
+        <text x="26" y="16" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="0.05em">CONTAINER MANIPULATION</text>
+        
+        <text x="420" y="16" fill="#7B818B" font-family="monospace" font-size="12" font-weight="bold">TYPE 04/12</text>
+        
+        <!-- Big Bold Title -->
+        <text x="0" y="62" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="700" letter-spacing="-0.02em">Hidden PDF Layers &amp; Redacts</text>
+        <line x1="0" y1="80" x2="520" y2="80" stroke="#2A303C" stroke-width="1.5"/>
+    </g>
+
+    
+            <!-- PDF Layer Peel -->
+            <g transform="translate(50, 140)">
+                <rect width="500" height="280" rx="10" fill="#141720" stroke="#2A303C" stroke-width="2"/>
+                
+                <g transform="translate(30, 25)">
+                    <!-- Top fake layer -->
+                    <rect width="440" height="95" rx="6" fill="#1E2333" stroke="#3B4252"/>
+                    <text x="25" y="30" fill="#94A3B8" font-family="sans-serif" font-size="12" font-weight="bold">SURFACE VIEW (What Human Eyes See):</text>
+                    <rect x="25" y="45" width="390" height="35" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+                    <text x="40" y="68" fill="#0F172A" font-family="sans-serif" font-size="14" font-weight="bold">Status: APPROVED AND VERIFIED</text>
+                </g>
+                
+                <g transform="translate(30, 140)">
+                    <!-- Underneath hidden layer -->
+                    <rect width="440" height="115" rx="6" fill="#231626" stroke="#8B5CF6" stroke-width="2"/>
+                    <text x="25" y="30" fill="#C084FC" font-family="sans-serif" font-size="12" font-weight="bold">HIDDEN BYTE STREAM (Recovered Underneath):</text>
+                    <rect x="25" y="45" width="390" height="40" rx="4" fill="#EF4444" fill-opacity="0.15" stroke="#EF4444"/>
+                    <text x="40" y="70" fill="#EF4444" font-family="sans-serif" font-size="15" font-weight="bold">Status: REJECTED / APPLICATION TERMINATED</text>
+                    <text x="25" y="102" fill="#A855F7" font-family="sans-serif" font-size="11">White rectangle placed over text without flattening</text>
+                </g>
+            </g>
+        
+
+    <!-- Footer Description -->
+    <g transform="translate(40, 525)">
+        <line x1="0" y1="0" x2="520" y2="0" stroke="#2A303C" stroke-width="1.5"/>
+        <text x="0" y="32" fill="#CBD5E1" font-family="sans-serif" font-size="14" font-weight="500">Uncovers text covered with white boxes or unflattened PDF layers</text>
+        <text x="0" y="52" fill="#64748B" font-family="monospace" font-size="11">FORGIFY DETECTOR BUS · ACTIVE ANALYSIS</text>
+    </g>
+</svg>

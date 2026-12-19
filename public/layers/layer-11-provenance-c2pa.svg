@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" fill="none">
+    <rect width="600" height="600" fill="#0D0F14" rx="16"/>
+    
+    <!-- Technical Grid -->
+    <defs>
+        <pattern id="grid-11" width="24" height="24" patternUnits="userSpaceOnUse">
+            <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#171B24" stroke-width="1"/>
+        </pattern>
+        <linearGradient id="card-border-11" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#EF4444" stop-opacity="0.6"/>
+            <stop offset="50%" stop-color="#2A303C" stop-opacity="0.8"/>
+            <stop offset="100%" stop-color="#EF4444" stop-opacity="0.3"/>
+        </linearGradient>
+    </defs>
+    <rect width="600" height="600" fill="url(#grid-11)" rx="16"/>
+    <rect x="1.5" y="1.5" width="597" height="597" rx="15" fill="none" stroke="url(#card-border-11)" stroke-width="2.5"/>
+    
+    <!-- Header: Bold &amp; High Contrast -->
+    <g transform="translate(40, 36)">
+        <!-- Top Pill Badge -->
+        <rect x="0" y="0" width="170" height="24" rx="4" fill="#EF4444" fill-opacity="0.2" stroke="#EF4444" stroke-width="1.5"/>
+        <circle cx="14" cy="12" r="4" fill="#EF4444"/>
+        <text x="26" y="16" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="0.05em">CRYPTOGRAPHIC FRAUD</text>
+        
+        <text x="420" y="16" fill="#7B818B" font-family="monospace" font-size="12" font-weight="bold">TYPE 11/12</text>
+        
+        <!-- Big Bold Title -->
+        <text x="0" y="62" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="700" letter-spacing="-0.02em">Broken &amp; Revoked Signatures</text>
+        <line x1="0" y1="80" x2="520" y2="80" stroke="#2A303C" stroke-width="1.5"/>
+    </g>
+
+    
+            <!-- Cryptographic chain breakdown -->
+            <g transform="translate(50, 140)">
+                <rect width="500" height="280" rx="10" fill="#141720" stroke="#2A303C" stroke-width="2"/>
+                
+                <!-- Tree items -->
+                <g transform="translate(30, 25)">
+                    <rect width="440" height="42" rx="6" fill="#142820" stroke="#10B981" stroke-width="1.5"/>
+                    <text x="20" y="26" fill="#6EE7B7" font-family="sans-serif" font-size="13" font-weight="bold">✓ C2PA Origin Manifest: Intact</text>
+                </g>
+                
+                <g transform="translate(30, 78)">
+                    <rect width="440" height="42" rx="6" fill="#142820" stroke="#10B981" stroke-width="1.5"/>
+                    <text x="20" y="26" fill="#6EE7B7" font-family="sans-serif" font-size="13" font-weight="bold">✓ Root Certificate: Ministry of Corporate Affairs</text>
+                </g>
+                
+                <g transform="translate(30, 131)">
+                    <rect width="440" height="55" rx="6" fill="#2A161C" stroke="#EF4444" stroke-width="2"/>
+                    <text x="20" y="25" fill="#EF4444" font-family="sans-serif" font-size="13" font-weight="bold">✗ SHA-256 HASH VERIFICATION FAILED</text>
+                    <text x="20" y="45" fill="#FCA5A5" font-family="sans-serif" font-size="11">Bytes modified after digital signing was applied</text>
+                </g>
+                
+                <rect x="30" y="200" width="440" height="60" rx="6" fill="#22161A" stroke="#EF4444" stroke-width="1.5"/>
+                <text x="50" y="226" fill="#EF4444" font-family="sans-serif" font-size="13" font-weight="bold">COURT ADMISSIBILITY: REVOKED</text>
+                <text x="50" y="246" fill="#FCA5A5" font-family="sans-serif" font-size="11">Digital seal was broken by post-signing document alterations</text>
+            </g>
+        
+
+    <!-- Footer Description -->
+    <g transform="translate(40, 525)">
+        <line x1="0" y1="0" x2="520" y2="0" stroke="#2A303C" stroke-width="1.5"/>
+        <text x="0" y="32" fill="#CBD5E1" font-family="sans-serif" font-size="14" font-weight="500">Verifies cryptographic digital certificates &amp; exposes broken signatures</text>
+        <text x="0" y="52" fill="#64748B" font-family="monospace" font-size="11">FORGIFY DETECTOR BUS · ACTIVE ANALYSIS</text>
+    </g>
+</svg>

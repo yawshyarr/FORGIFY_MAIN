@@ -1,0 +1,475 @@
+{
+  "dataset": "synthetic_pan_like_pilot",
+  "samples": [
+    {
+      "caseId": "PANP-000_genuine",
+      "referenceImage": "references/PANP-000.png",
+      "evidenceImage": "evidence/PANP-000_genuine.png",
+      "documentType": "pan_like",
+      "manipulation": "genuine",
+      "fieldsChanged": [],
+      "expectedDocumentStatus": "genuine",
+      "mask_path": "masks/PANP-000_genuine.png",
+      "region": null
+    },
+    {
+      "caseId": "PANP-000_brightness",
+      "referenceImage": "references/PANP-000.png",
+      "evidenceImage": "evidence/PANP-000_brightness.png",
+      "documentType": "pan_like",
+      "manipulation": "brightness",
+      "fieldsChanged": [],
+      "expectedDocumentStatus": "genuine",
+      "mask_path": "masks/PANP-000_brightness.png",
+      "region": null
+    },
+    {
+      "caseId": "PANP-000_name_replacement",
+      "referenceImage": "references/PANP-000.png",
+      "evidenceImage": "evidence/PANP-000_name_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "name_replacement",
+      "fieldsChanged": [
+        "name"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-000_name_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.40789473684210525,
+        "width": 0.5416666666666666,
+        "height": 0.05263157894736842
+      }
+    },
+    {
+      "caseId": "PANP-000_pan_replacement",
+      "referenceImage": "references/PANP-000.png",
+      "evidenceImage": "evidence/PANP-000_pan_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "pan_replacement",
+      "fieldsChanged": [
+        "pan_number"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-000_pan_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.25,
+        "width": 0.25833333333333336,
+        "height": 0.05921052631578947
+      }
+    },
+    {
+      "caseId": "PANP-000_dob_replacement",
+      "referenceImage": "references/PANP-000.png",
+      "evidenceImage": "evidence/PANP-000_dob_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "dob_replacement",
+      "fieldsChanged": [
+        "date_of_birth"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-000_dob_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.618421052631579,
+        "width": 0.225,
+        "height": 0.05263157894736842
+      }
+    },
+    {
+      "caseId": "PANP-000_parent_name_replacement",
+      "referenceImage": "references/PANP-000.png",
+      "evidenceImage": "evidence/PANP-000_parent_name_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "parent_name_replacement",
+      "fieldsChanged": [
+        "parent_name"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-000_parent_name_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.5131578947368421,
+        "width": 0.5416666666666666,
+        "height": 0.05263157894736842
+      }
+    },
+    {
+      "caseId": "PANP-001_genuine",
+      "referenceImage": "references/PANP-001.png",
+      "evidenceImage": "evidence/PANP-001_genuine.png",
+      "documentType": "pan_like",
+      "manipulation": "genuine",
+      "fieldsChanged": [],
+      "expectedDocumentStatus": "genuine",
+      "mask_path": "masks/PANP-001_genuine.png",
+      "region": null
+    },
+    {
+      "caseId": "PANP-001_brightness",
+      "referenceImage": "references/PANP-001.png",
+      "evidenceImage": "evidence/PANP-001_brightness.png",
+      "documentType": "pan_like",
+      "manipulation": "brightness",
+      "fieldsChanged": [],
+      "expectedDocumentStatus": "genuine",
+      "mask_path": "masks/PANP-001_brightness.png",
+      "region": null
+    },
+    {
+      "caseId": "PANP-001_name_replacement",
+      "referenceImage": "references/PANP-001.png",
+      "evidenceImage": "evidence/PANP-001_name_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "name_replacement",
+      "fieldsChanged": [
+        "name"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-001_name_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.40789473684210525,
+        "width": 0.5416666666666666,
+        "height": 0.05263157894736842
+      }
+    },
+    {
+      "caseId": "PANP-001_pan_replacement",
+      "referenceImage": "references/PANP-001.png",
+      "evidenceImage": "evidence/PANP-001_pan_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "pan_replacement",
+      "fieldsChanged": [
+        "pan_number"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-001_pan_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.25,
+        "width": 0.25833333333333336,
+        "height": 0.05921052631578947
+      }
+    },
+    {
+      "caseId": "PANP-001_dob_replacement",
+      "referenceImage": "references/PANP-001.png",
+      "evidenceImage": "evidence/PANP-001_dob_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "dob_replacement",
+      "fieldsChanged": [
+        "date_of_birth"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-001_dob_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.618421052631579,
+        "width": 0.225,
+        "height": 0.05263157894736842
+      }
+    },
+    {
+      "caseId": "PANP-001_parent_name_replacement",
+      "referenceImage": "references/PANP-001.png",
+      "evidenceImage": "evidence/PANP-001_parent_name_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "parent_name_replacement",
+      "fieldsChanged": [
+        "parent_name"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-001_parent_name_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.5131578947368421,
+        "width": 0.5416666666666666,
+        "height": 0.05263157894736842
+      }
+    },
+    {
+      "caseId": "PANP-002_genuine",
+      "referenceImage": "references/PANP-002.png",
+      "evidenceImage": "evidence/PANP-002_genuine.png",
+      "documentType": "pan_like",
+      "manipulation": "genuine",
+      "fieldsChanged": [],
+      "expectedDocumentStatus": "genuine",
+      "mask_path": "masks/PANP-002_genuine.png",
+      "region": null
+    },
+    {
+      "caseId": "PANP-002_brightness",
+      "referenceImage": "references/PANP-002.png",
+      "evidenceImage": "evidence/PANP-002_brightness.png",
+      "documentType": "pan_like",
+      "manipulation": "brightness",
+      "fieldsChanged": [],
+      "expectedDocumentStatus": "genuine",
+      "mask_path": "masks/PANP-002_brightness.png",
+      "region": null
+    },
+    {
+      "caseId": "PANP-002_name_replacement",
+      "referenceImage": "references/PANP-002.png",
+      "evidenceImage": "evidence/PANP-002_name_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "name_replacement",
+      "fieldsChanged": [
+        "name"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-002_name_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.40789473684210525,
+        "width": 0.5416666666666666,
+        "height": 0.05263157894736842
+      }
+    },
+    {
+      "caseId": "PANP-002_pan_replacement",
+      "referenceImage": "references/PANP-002.png",
+      "evidenceImage": "evidence/PANP-002_pan_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "pan_replacement",
+      "fieldsChanged": [
+        "pan_number"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-002_pan_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.25,
+        "width": 0.25833333333333336,
+        "height": 0.05921052631578947
+      }
+    },
+    {
+      "caseId": "PANP-002_dob_replacement",
+      "referenceImage": "references/PANP-002.png",
+      "evidenceImage": "evidence/PANP-002_dob_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "dob_replacement",
+      "fieldsChanged": [
+        "date_of_birth"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-002_dob_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.618421052631579,
+        "width": 0.225,
+        "height": 0.05263157894736842
+      }
+    },
+    {
+      "caseId": "PANP-002_parent_name_replacement",
+      "referenceImage": "references/PANP-002.png",
+      "evidenceImage": "evidence/PANP-002_parent_name_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "parent_name_replacement",
+      "fieldsChanged": [
+        "parent_name"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-002_parent_name_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.5131578947368421,
+        "width": 0.5416666666666666,
+        "height": 0.05263157894736842
+      }
+    },
+    {
+      "caseId": "PANP-003_genuine",
+      "referenceImage": "references/PANP-003.png",
+      "evidenceImage": "evidence/PANP-003_genuine.png",
+      "documentType": "pan_like",
+      "manipulation": "genuine",
+      "fieldsChanged": [],
+      "expectedDocumentStatus": "genuine",
+      "mask_path": "masks/PANP-003_genuine.png",
+      "region": null
+    },
+    {
+      "caseId": "PANP-003_brightness",
+      "referenceImage": "references/PANP-003.png",
+      "evidenceImage": "evidence/PANP-003_brightness.png",
+      "documentType": "pan_like",
+      "manipulation": "brightness",
+      "fieldsChanged": [],
+      "expectedDocumentStatus": "genuine",
+      "mask_path": "masks/PANP-003_brightness.png",
+      "region": null
+    },
+    {
+      "caseId": "PANP-003_name_replacement",
+      "referenceImage": "references/PANP-003.png",
+      "evidenceImage": "evidence/PANP-003_name_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "name_replacement",
+      "fieldsChanged": [
+        "name"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-003_name_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.40789473684210525,
+        "width": 0.5416666666666666,
+        "height": 0.05263157894736842
+      }
+    },
+    {
+      "caseId": "PANP-003_pan_replacement",
+      "referenceImage": "references/PANP-003.png",
+      "evidenceImage": "evidence/PANP-003_pan_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "pan_replacement",
+      "fieldsChanged": [
+        "pan_number"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-003_pan_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.25,
+        "width": 0.25833333333333336,
+        "height": 0.05921052631578947
+      }
+    },
+    {
+      "caseId": "PANP-003_dob_replacement",
+      "referenceImage": "references/PANP-003.png",
+      "evidenceImage": "evidence/PANP-003_dob_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "dob_replacement",
+      "fieldsChanged": [
+        "date_of_birth"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-003_dob_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.618421052631579,
+        "width": 0.225,
+        "height": 0.05263157894736842
+      }
+    },
+    {
+      "caseId": "PANP-003_parent_name_replacement",
+      "referenceImage": "references/PANP-003.png",
+      "evidenceImage": "evidence/PANP-003_parent_name_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "parent_name_replacement",
+      "fieldsChanged": [
+        "parent_name"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-003_parent_name_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.5131578947368421,
+        "width": 0.5416666666666666,
+        "height": 0.05263157894736842
+      }
+    },
+    {
+      "caseId": "PANP-004_genuine",
+      "referenceImage": "references/PANP-004.png",
+      "evidenceImage": "evidence/PANP-004_genuine.png",
+      "documentType": "pan_like",
+      "manipulation": "genuine",
+      "fieldsChanged": [],
+      "expectedDocumentStatus": "genuine",
+      "mask_path": "masks/PANP-004_genuine.png",
+      "region": null
+    },
+    {
+      "caseId": "PANP-004_brightness",
+      "referenceImage": "references/PANP-004.png",
+      "evidenceImage": "evidence/PANP-004_brightness.png",
+      "documentType": "pan_like",
+      "manipulation": "brightness",
+      "fieldsChanged": [],
+      "expectedDocumentStatus": "genuine",
+      "mask_path": "masks/PANP-004_brightness.png",
+      "region": null
+    },
+    {
+      "caseId": "PANP-004_name_replacement",
+      "referenceImage": "references/PANP-004.png",
+      "evidenceImage": "evidence/PANP-004_name_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "name_replacement",
+      "fieldsChanged": [
+        "name"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-004_name_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.40789473684210525,
+        "width": 0.5416666666666666,
+        "height": 0.05263157894736842
+      }
+    },
+    {
+      "caseId": "PANP-004_pan_replacement",
+      "referenceImage": "references/PANP-004.png",
+      "evidenceImage": "evidence/PANP-004_pan_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "pan_replacement",
+      "fieldsChanged": [
+        "pan_number"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-004_pan_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.25,
+        "width": 0.25833333333333336,
+        "height": 0.05921052631578947
+      }
+    },
+    {
+      "caseId": "PANP-004_dob_replacement",
+      "referenceImage": "references/PANP-004.png",
+      "evidenceImage": "evidence/PANP-004_dob_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "dob_replacement",
+      "fieldsChanged": [
+        "date_of_birth"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-004_dob_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.618421052631579,
+        "width": 0.225,
+        "height": 0.05263157894736842
+      }
+    },
+    {
+      "caseId": "PANP-004_parent_name_replacement",
+      "referenceImage": "references/PANP-004.png",
+      "evidenceImage": "evidence/PANP-004_parent_name_replacement.png",
+      "documentType": "pan_like",
+      "manipulation": "parent_name_replacement",
+      "fieldsChanged": [
+        "parent_name"
+      ],
+      "expectedDocumentStatus": "manipulated",
+      "mask_path": "masks/PANP-004_parent_name_replacement.png",
+      "region": {
+        "x": 0.325,
+        "y": 0.5131578947368421,
+        "width": 0.5416666666666666,
+        "height": 0.05263157894736842
+      }
+    }
+  ]
+}
